@@ -1,0 +1,30 @@
+:root{
+ --primary:#0B3D91;
+ --secondary:#198754;
+ --accent:#FF8C00;
+ --bg:#F8FAFC;
+ --white:#fff;
+}
+
+body{
+ background:var(--bg);
+ font-family:'Poppins',sans-serif;
+}
+
+.card{
+ background:#fff;
+ border-radius:18px;
+ box-shadow:0 10px 25px rgba(0,0,0,.08);
+ transition:.3s;
+}
+
+.card:hover{
+ transform:translateY(-8px);
+}
+
+.btn{
+ background:linear-gradient(90deg,#0B3D91,#198754);
+ color:#fff;
+ border-radius:50px;
+ padding:12px 25px;
+}
